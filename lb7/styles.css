@@ -1,3 +1,7 @@
-#events_container {
+.events_container {
     padding: 3rem 0 3rem 0;
+    background-color: #252775;
+    font-family: 'Roboto Condensed';
+    font-style: normal;
+    font-weight: normal;
 }
