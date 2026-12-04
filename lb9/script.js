@@ -1,15 +1,16 @@
-//console.log(x);
-let x = 5;
-//console.log(x);
 
-/*console.log(y);
+/*console.log(x);
+let x = 5;
+console.log(x);
+
+console.log(y);
 {var y = 5};
 console.log(y);
 */
 //console.log(c);
-const c = 5;
+//const c = 5;
 //c = 15;
-console.log(c);
+/*console.log(c);
 
 let str = `hello world ${c}`;
 console.log(str);
@@ -27,8 +28,9 @@ console.log(typeof b);
 console.log(typeof k);
 console.log(typeof student);
 
-let n1 = 5;
+let n1 = 6;
 let n2 = '5';
 console.log(n1 !== n2);
 console.log(++n1);
-alert(str);
+*/
+//alert(str);
