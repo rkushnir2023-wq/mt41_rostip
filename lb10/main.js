@@ -1,4 +1,5 @@
 //Задвання 1
+{
 let n = parseInt(prompt("Введіть розмір матриці n:"));
 for (let i = 0; i < n; i++) {
     let row = "";
@@ -11,8 +12,9 @@ for (let i = 0; i < n; i++) {
     }
     console.log(row);
 }
-
+}
 //Задвання 2
+{
 let a = parseFloat(prompt("Введіть перший елемент ряду (a):"));
 let r = parseFloat(prompt("Введіть співвідношення (r):"));
 let n = parseInt(prompt("Введіть кількість членів ряду (n):"));
@@ -28,8 +30,9 @@ if (!isNaN(a) && !isNaN(r) && !isNaN(n) && n > 0) {
     console.log("Сума ряду: " + sum);
     alert("Сума ряду: " + sum);
 }
-
+}
 //Задвання 3
+{
 console.log("Введіть 'end' для виходу.");
 while (true) {
     let operation = prompt("Введіть операцію (+, -, *, /, %) або 'end' для виходу:");
@@ -70,4 +73,5 @@ while (true) {
         console.log(outputMsg);
         alert(outputMsg);
     }
+}
 }
