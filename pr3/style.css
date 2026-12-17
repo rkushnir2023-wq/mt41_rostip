@@ -1,0 +1,173 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    background-color: #333;
+  }
+  
+  .menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+  }
+  
+  .menu li {
+    margin: 10px;
+  }
+  
+  .menu a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .menu a:hover {
+    text-decoration: underline;
+  }
+  
+  section {
+    padding: 20px;
+    margin: 20px 0;
+  }
+  
+  #home h1 {
+    color: #0654b3;
+  }
+  
+  #home p {
+    line-height: 1.6;
+  }
+  
+  .trivia-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  
+  .trivia-item img {
+    width: 150px;
+    margin-right: 20px;
+    border-radius: 5px;
+  }
+  
+  .categories-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  .categories-list li {
+    margin-right: 20px;
+  }
+  
+  .categories-list a {
+    color: #0654b3;
+    text-decoration: none;
+  }
+  
+  .categories-list a:hover {
+    text-decoration: underline;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  th, td {
+    padding: 8px;
+    border: 1px solid #ccc;
+    text-align: left;
+  }
+  
+  th {
+    background-color: #333;
+    color: white;
+  }
+  
+  .subscribe-btn {
+    padding: 12px 24px;
+    background-color: #0654b3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    animation: pulse 2s infinite;
+  }
+  
+  .subscribe-btn:hover {
+    background-color: #043b80;
+  }
+  
+  @keyframes pulse {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.08); }
+    100% { transform: scale(1); }
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+  }
+  
+  form label {
+    margin-top: 10px;
+  }
+  
+  form input,
+  form textarea {
+    padding: 10px;
+    margin-top: 5px;
+  }
+  
+  form button {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #0654b3;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  form button:hover {
+    background-color: #043b80;
+  }
+  
+  footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+  }
+  
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+  
+  @media (max-width: 600px) {
+    .trivia-item {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .trivia-item img {
+      margin-bottom: 10px;
+    }
+    table {
+      font-size: 14px;
+    }
+  }

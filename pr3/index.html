@@ -1,25 +1,140 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Практична 3</title>
+    <title>Практична 3:</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <section id="navigation">
 
-    </section>
+    <header>
+        <nav aria-label="Головне меню">
+            <ul class="menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <section id="main-page">
+    <main>
+        <section id="home">
+            <h1>World Trivia</h1>
+            <p>World Trivia — це сайт із цікавими вікторинами з усього світу. Перевіряйте свої знання, змагайтеся з
+                іншими гравцями та дізнавайтеся нове щодня.</p>
+        </section>
 
-    </section>
+        <section id="trivia">
+            <h2>Trivia</h2>
+            <div class="trivia-item">
+                <img src="https://picsum.photos/id/1015/150/100" alt="Річка та гори">
+                <p>Яка найдовша річка у світі? Багато хто сперечається між Нілом та Амазонкою.</p>
+            </div>
+            <div class="trivia-item">
+                <img src="https://picsum.photos/id/1018/150/100" alt="Гірський пейзаж">
+                <p>Яка найвища гора світу? Це Еверест, висота якого понад 8800 метрів.</p>
+            </div>
+            <div class="trivia-item">
+                <img src="https://picsum.photos/id/1040/150/100" alt="Старий замок">
+                <p>У якій країні знаходиться найбільше замків? Відповідь вас здивує!</p>
+            </div>
+        </section>
+
+        <section id="categories">
+            <h2>Categories</h2>
+            <ul class="categories-list">
+                <li><a href="#">Історія</a></li>
+                <li><a href="#">Географія</a></li>
+                <li><a href="#">Наука</a></li>
+                <li><a href="#">Спорт</a></li>
+                <li><a href="#">Кіно</a></li>
+            </ul>
+        </section>
+
+        <section id="scores">
+            <h2>Scores</h2>
+            <table>
+                <caption class="sr-only">Таблиця найкращих результатів</caption>
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Name</th>
+                        <th>Score</th>
+                        <th>Country</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Олена</td>
+                        <td>980</td>
+                        <td>Ukraine</td>
+                        <td>Географія</td>
+                        <td>2026-12-01</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>John</td>
+                        <td>940</td>
+                        <td>USA</td>
+                        <td>Наука</td>
+                        <td>2026-12-03</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Marta</td>
+                        <td>910</td>
+                        <td>Poland</td>
+                        <td>Історія</td>
+                        <td>2026-12-05</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Hans</td>
+                        <td>880</td>
+                        <td>Germany</td>
+                        <td>Спорт</td>
+                        <td>2026-12-07</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="subscribe">
+            <h2>Subscribe</h2>
+            <button class="subscribe-btn" type="button">Subscribe to Puzzle of the Day</button>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Маєте питання чи пропозиції? Напишіть нам!</p>
+            <form action="#" method="post">
+                <label for="name">Ім’я</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Повідомлення</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Надіслати</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 World Trivia. Усі права захищено.</p>
+    </footer>
 
 </body>
-
-<footer>
-
-</footer>
 
 </html>
